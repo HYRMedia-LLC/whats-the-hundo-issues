@@ -1,6 +1,7 @@
-name: Report an issue
-description: Report a bug, information problem, event problem, or other product issue.
+name: iOS app
+description: Report a problem or request a feature for the iPhone and iPad app.
 title: "[Issue]: "
+labels: ["iOS"]
 body:
   - type: markdown
     attributes:
@@ -26,13 +27,11 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: List the steps that cause the issue.
+      description: List the steps that cause the issue. Leave this empty for a feature request.
       placeholder: |
         1. Open ...
         2. Select ...
         3. See ...
-    validations:
-      required: true
   - type: textarea
     id: expected
     attributes:
@@ -44,15 +43,13 @@ body:
     id: actual
     attributes:
       label: Actual behavior
-      description: Describe what happened instead.
-    validations:
-      required: true
+      description: Describe what happened instead. Leave this empty for a feature request.
   - type: input
     id: environment
     attributes:
-      label: App, browser, or device information
-      description: Include the app version, operating system, browser, and device when they apply.
-      placeholder: Example: iOS 26.1 on iPhone 17, app version 1.2.0
+      label: App and device information
+      description: Include the app version, operating system, and device.
+      placeholder: "Example: iOS 26.1 on iPhone 17, app version 1.2.0"
     validations:
       required: true
   - type: textarea
