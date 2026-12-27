@@ -5,7 +5,7 @@ Use this public repository to report bugs, incorrect information, event problems
 - [Browse open issues](https://github.com/HYRMedia-LLC/whats-the-hundo-issues/issues)
 - [Report a problem or request a feature](https://github.com/HYRMedia-LLC/whats-the-hundo-issues/issues/new/choose)
 
-Before you open an issue, search the existing issues to avoid duplicates. Add the **iOS** or **Android** label to identify the affected app. Add **Information Accuracy** or **Event Issues** when it applies.
+Before you open an issue, search the existing issues to avoid duplicates. Select the form for the affected app. The form adds the **iOS** or **Android** label, which sends the report to the correct team.
 
 Include clear steps, expected behavior, actual behavior, and screenshots when they help explain the problem. For information or event reports, include the affected Pokemon, raid, event, date, and timezone when possible.
 
